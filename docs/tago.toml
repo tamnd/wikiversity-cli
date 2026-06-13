@@ -1,0 +1,10 @@
+title       = "wv"
+baseURL     = "https://wikiversity-cli.tamnd.com/"
+description = "Browse English Wikiversity learning resources"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/wikiversity-cli"
